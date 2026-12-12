@@ -1,48 +1,45 @@
+<!-- CAPA: substituir pelo banner final aprovado.
+Alt text previsto: "Concego, dragão verde de óculos de VR e bengala-cajado. Eu Concego Jogar: jogos e ferramentas inclusivas para todo mundo jogar junto." -->
+
 # Eu Concego Jogar
 
-Bem-vindo ao nosso espaço oficial! O **Eu Concego Jogar** é uma iniciativa focada no desenvolvimento de jogos, softwares e soluções inclusivas, pensados e criados desde o início para que todo mundo possa jogar e usar junto.
+**Jogos e ferramentas inclusivas, criados desde o início para todo mundo jogar e usar junto.**
 
----
+Somos um projeto brasileiro de jogos, ferramentas e soluções digitais inclusivas. Não fazemos uma versão “especial” separada: som, imagem, texto e controle nascem conversando no mesmo produto, para ninguém ficar de fora da partida.
 
-## 👥 Quem Somos
+## Carros-chefe em desenvolvimento
 
-*   **Adri Lima:** Co-fundadora, Designer de Interface (UX/UI) e Analista de Qualidade Visual. É a mente por trás da projeção estética, das formas e dos testes de usabilidade inclusiva das nossas ferramentas.
-*   **Anderson Carvalho:** Co-fundador e Desenvolvedor Fullstack. É o responsável pela arquitetura de código, lógica de programação e engenharia dos sistemas.
+- **[Phoenix Island](https://github.com/concego/phoenix-island-prototype)** — RPG de sobrevivência 3D em primeira pessoa, com exploração, coleta, crafting e orientação inclusiva.
+- **[Bites & Baits](https://github.com/concego/bites-and-baits-full)** — jogo de pesca com mapas, espécies, inventário e sistemas de progressão.
 
----
+## Para jogar e usar agora
 
-## 🎮 Nossos Jogos e Ferramentas (MVPs)
+- **[Dino Crawler](https://github.com/concego/DinoCrawler)** — roguelike ASCII acessível criado para a GMTK Game Jam 2026.
+- **[Mouse Atlas](https://github.com/concego/mouse-atlas)** — addon experimental para NVDA explorar e controlar o mouse pelo teclado, com retorno falado.
+- **[Sinfonia das Gemas](https://github.com/concego/sinfonia-das-gemas)** — Match 3 inclusivo, sonificado e com visual geométrico. [Jogar na web](https://concego.github.io/sinfonia-das-gemas) · [Vídeo demonstrativo](https://youtu.be/ijsS8-eemFI)
+- **[Manuscrito v2](https://github.com/concego/manuscrito-v2)** — estúdio acessível e offline para formatação de documentos e exportação de PDF. [Usar na web](https://concego.github.io/manuscrito-v2)
 
-### 💎 Sinfonia das Gemas (v1)
-Jogo de combinação de trincas (estilo Candy Crush) totalmente inclusivo, sonificado e com visual geométrico projetado para que todas as pessoas joguem juntas.
-*   [Assistir ao vídeo demonstrativo no YouTube](https://youtu.be/ijsS8-eemFI)
-*   [Jogar o Sinfonia das Gemas na Web](https://concego.github.io/sinfonia-das-gemas)
+## O que fazemos
 
-### 📜 Manuscrito (v2) - Estúdio de Formatação
-Versão profissional e acessível para criação de documentos e exportação de PDFs com templates comerciais. Totalmente offline e acessível.
-*   [Usar o Manuscrito v2 na Web](https://concego.github.io/manuscrito-v2)
+- Jogos inclusivos para navegador, desktop e Android.
+- Ferramentas de acessibilidade e produtividade.
+- Mods e pesquisas para tornar jogos existentes mais jogáveis.
+- Consultoria e avaliação de acessibilidade digital.
 
+## Quem somos
 
+**Anderson Carvalho** — cofundador e desenvolvedor. Arquitetura, lógica, engenharia, testes, vídeos e SEO.
 
-### 🎓 Canudo (v1)
-Motor de automação acadêmica que agiliza a geração e o envio em massa de certificados para cursos e treinamentos.
-*   [Usar o Canudo na Web](https://concego.github.io/canudo)
+**Adri Lima** — cofundadora e diretora criativa. Direção criativa, qualidade, pessoas e redes sociais.
 
----
+## Nossa regra
 
-## ☕ Apoie o Nosso Trabalho Independente
-Gostou de algum projeto ou o nosso software resolveu o seu problema? Você pode apoiar a nossa marca nos pagando um café para incentivar o desenvolvimento das versões v2 mais robustas!
-*   **Chave Pix (E-mail):** `euconcego@gmail.com`
+Acessível não basta se exclui alguém do outro lado. Nosso produto não trava ninguém: quem enxerga, quem não enxerga e quem está só acompanhando precisam conseguir participar da mesma experiência.
 
----
+## Contato
 
-## 📱 Soluções Corporativas e Customização
-Desenvolvemos **versões robustas e customizadas** do Canudo e do Manuscrito para instituições de ensino técnico, faculdades e empresas, adaptando templates, regras de bancas e relatórios de estágio sob medida para a sua necessidade.
-*   [Fale conosco no WhatsApp Business do Euconcegojogar](https://wa.me/553287132634)
+Para soluções corporativas e customização, fale conosco pelo [WhatsApp Business do Eu Concego Jogar](https://wa.me/553287132634).
 
----
+## Licença
 
-## ⚖️ Licença
-Este repositório e os projetos aqui listados estão sob a [Licença MIT](LICENSE). Sinta-se livre para usar, estudar e contribuir com o código, respeitando os direitos autorais da marca.
-
-
+Este repositório está sob a [Licença MIT](LICENSE).
